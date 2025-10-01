@@ -23,17 +23,67 @@ export function NextJSIcon({ ...svgProps }: _svgProp) {
     <svg
       xmlns='http://www.w3.org/2000/svg'
       fill='none'
-      viewBox='0 0 394 80'
+      viewBox='0 0 180 180'
+      height='1em'
+      width='1em'
       {...svgProps}
     >
-      <path
-        fill='#000'
-        d='M262 0h68.5v12.7h-27.2v66.6h-13.6V12.7H262V0ZM149 0v12.7H94v20.4h44.3v12.6H94v21h55v12.6H80.5V0h68.7zm34.3 0h-17.8l63.8 79.4h17.9l-32-39.7 32-39.6h-17.9l-23 28.6-23-28.6zm18.3 56.7-9-11-27.1 33.7h17.8l18.3-22.7z'
-      />
-      <path
-        fill='#000'
-        d='M81 79.3 17 0H0v79.3h13.6V17l50.2 62.3H81Zm252.6-.4c-1 0-1.8-.4-2.5-1s-1.1-1.6-1.1-2.6.3-1.8 1-2.5 1.6-1 2.6-1 1.8.3 2.5 1a3.4 3.4 0 0 1 .6 4.3 3.7 3.7 0 0 1-3 1.8zm23.2-33.5h6v23.3c0 2.1-.4 4-1.3 5.5a9.1 9.1 0 0 1-3.8 3.5c-1.6.8-3.6 1.3-5.8 1.3-2.2 0-4.2-.5-5.8-1.3a9.1 9.1 0 0 1-3.8-3.5c-.9-1.5-1.3-3.4-1.3-5.5V45.5h6v23.3c0 .8.1 1.6.4 2.2.2.6.6 1.1 1.1 1.4.5.3 1.1.5 1.8.5s1.3-.2 1.8-.5c.5-.3.9-.8 1.1-1.4.3-.6.4-1.4.4-2.2V45.5z'
-      />
+      <mask
+        id='mask0_408_134'
+        style={{ maskType: 'alpha' }}
+        maskUnits='userSpaceOnUse'
+        x='0'
+        y='0'
+        width='180'
+        height='180'
+      >
+        <circle cx='90' cy='90' r='90' fill='black' />
+      </mask>
+      <g mask='url(#mask0_408_134)'>
+        <circle
+          cx='90'
+          cy='90'
+          r='90'
+          fill='black'
+          stroke='currentColor'
+          strokeWidth='0'
+        />
+        <path
+          d='m149.508 157.52-69.142-75.597v59.938h-12.558v-82.27h13.905l69.142 75.597v-59.938h12.558v82.27h-13.905z'
+          fill='url(#paint0_linear_408_134)'
+        />
+        <rect
+          x='121'
+          y='48'
+          width='3'
+          height='60'
+          fill='url(#paint1_linear_408_134)'
+        />
+      </g>
+      <defs>
+        <linearGradient
+          id='paint0_linear_408_134'
+          x1='109'
+          y1='116.5'
+          x2='144.5'
+          y2='160.5'
+          gradientUnits='userSpaceOnUse'
+        >
+          <stop stopColor='white' />
+          <stop offset='1' stopColor='white' stopOpacity='0' />
+        </linearGradient>
+        <linearGradient
+          id='paint1_linear_408_134'
+          x1='121.5'
+          y1='48'
+          x2='121.5'
+          y2='108'
+          gradientUnits='userSpaceOnUse'
+        >
+          <stop stopColor='white' />
+          <stop offset='1' stopColor='white' stopOpacity='0' />
+        </linearGradient>
+      </defs>
     </svg>
   );
 }
