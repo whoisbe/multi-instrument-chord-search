@@ -1,0 +1,131 @@
+.DrawPiano {
+  svg {
+  }
+  
+  .pianoContainer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1rem 0;
+  }
+
+  .info {
+    text-align: center;
+    font-size: var(--step--1);
+    margin-bottom: 0.5rem;
+    
+    .hand {
+      font-weight: bold;
+      text-transform: capitalize;
+    }
+    
+    .position {
+      color: var(--500);
+      font-size: var(--step--2);
+    }
+  }
+
+  .piano {
+    position: relative;
+    width: 280px;
+    height: 80px;
+    margin: 0.5rem 0;
+  }
+
+  .whiteKeys {
+    display: flex;
+    position: relative;
+    z-index: 1;
+  }
+
+  .whiteKey {
+    width: 20px;
+    height: 80px;
+    background: white;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 2px;
+    position: relative;
+    cursor: pointer;
+    transition: background-color 0.2s;
+
+    &.pressed {
+      background: var(--accent);
+      color: white;
+    }
+
+    .noteName {
+      font-size: 8px;
+      font-weight: bold;
+      margin-bottom: 1px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      
+      .octave {
+        font-size: 6px;
+        opacity: 0.7;
+        margin-top: -1px;
+      }
+    }
+
+    .fingering {
+      font-size: 10px;
+      font-weight: bold;
+      background: rgba(0, 0, 0, 0.8);
+      color: white;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 6px;
+    }
+  }
+
+  .blackKeys {
+    position: absolute;
+    top: 0;
+    left: 0;
+    z-index: 2;
+    width: 100%;
+    height: 48px;
+  }
+
+  .blackKey {
+    width: 12px;
+    height: 48px;
+    background: #333;
+    position: absolute;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    border-radius: 0 0 2px 2px;
+
+    &.pressed {
+      background: var(--accent);
+    }
+
+    .fingering {
+      font-size: 8px;
+      font-weight: bold;
+      background: rgba(255, 255, 255, 0.9);
+      color: black;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: absolute;
+      top: 4px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+  }
+}

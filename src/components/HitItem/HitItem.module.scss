@@ -1,0 +1,45 @@
+.HitItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeUp 0.75s ease-out forwards;
+  gap: 0.5rem;
+  padding: 1rem;
+  margin: 0.5rem 0;
+
+  h2 {
+    margin-bottom: 0.5rem;
+    font-size: calc(var(--step-0) + 0.2vmax);
+    text-align: center;
+  }
+
+  .instrumentBadge {
+    background: var(--200);
+    padding: 0.25rem 0.5rem;
+    border-radius: 12px;
+    font-size: var(--step--2);
+    font-weight: bold;
+    text-transform: capitalize;
+    margin-bottom: 0.5rem;
+  }
+
+  svg {
+    max-width: 250px;
+  }
+
+  #posCount {
+    font-size: var(--step--1);
+    margin-top: 0.5rem;
+  }
+}
+
+@keyframes fadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0px);
+  }
+}
